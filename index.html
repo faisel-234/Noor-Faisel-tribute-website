@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noor Faisel — Influential Figures Who Shaped My Vision</title>
+
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR — Fixed top bar with logo, links, theme toggle
+       ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo / Name -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-initials">NF</span>
+        <span class="logo-name">Noor Faisel</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#muhammad" class="nav-link">Muhammad</a></li>
+        <li><a href="#newton" class="nav-link">Newton</a></li>
+        <li><a href="#musk" class="nav-link">Musk</a></li>
+        <li><a href="#mandela" class="nav-link">Mandela</a></li>
+        <li><a href="#mlk" class="nav-link">MLK</a></li>
+        <li><a href="#guevara" class="nav-link">Guevara</a></li>
+        <li><a href="#napoleon" class="nav-link">Napoleon</a></li>
+        <li><a href="#caesar" class="nav-link">Caesar</a></li>
+      </ul>
+
+      <!-- Right Side Controls -->
+      <div class="nav-controls">
+        <!-- Dark / Light Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀</span>
+          <span class="theme-icon moon">☽</span>
+        </button>
+
+        <!-- Hamburger for Mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose">✕</button>
+    <ul class="drawer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#muhammad">Prophet Muhammad</a></li>
+      <li><a href="#newton">Isaac Newton</a></li>
+      <li><a href="#musk">Elon Musk</a></li>
+      <li><a href="#mandela">Nelson Mandela</a></li>
+      <li><a href="#mlk">Martin Luther King Jr.</a></li>
+      <li><a href="#guevara">Che Guevara</a></li>
+      <li><a href="#napoleon">Napoleon Bonaparte</a></li>
+      <li><a href="#caesar">Julius Caesar</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+
+  <!-- ============================================================
+       HERO SECTION — Full-screen split layout: photo | text
+       ============================================================ -->
+  <section class="hero" id="home">
+
+    <!-- Decorative background grid -->
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+
+    <!-- Left Side: Profile Photo -->
+    <div class="hero-photo-side reveal">
+      <div class="photo-frame">
+        <img
+          src="Noor Faisel.png"
+          alt="Noor Faisel — Profile Photo"
+          class="profile-photo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <!-- Fallback when photo not found -->
+        <div class="photo-fallback" style="display:none;">
+          <span class="fallback-initials">NF</span>
+        </div>
+        <div class="photo-ring" aria-hidden="true"></div>
+      </div>
+
+      <!-- Floating label badges -->
+      <div class="badge badge-1" aria-hidden="true">🌍 Global Thinker</div>
+      <div class="badge badge-2" aria-hidden="true">📚 Lifelong Learner</div>
+    </div>
+
+    <!-- Right Side: Text Content -->
+    <div class="hero-text-side">
+      <p class="hero-eyebrow reveal">Personal Tribute</p>
+
+      <h1 class="hero-title reveal reveal-delay-1">
+        Influential Figures<br />
+        <em>Who Shaped</em><br />
+        My Vision
+      </h1>
+
+      <p class="hero-description reveal reveal-delay-2">
+        Throughout history, certain extraordinary individuals have transcended their era
+        to leave an indelible mark on all of humanity. This tribute reflects my personal
+        journey of discovery — exploring the lives of prophets, scientists, revolutionaries,
+        and visionaries whose courage, intellect, and compassion continue to fuel my
+        ambition as a motivated, future-focused learner striving to make a meaningful impact.
+      </p>
+
+      <div class="hero-stats reveal reveal-delay-3">
+        <div class="stat">
+          <span class="stat-number">8</span>
+          <span class="stat-label">Remarkable Figures</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Domains of Greatness</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Lessons to Learn</span>
+        </div>
+      </div>
+
+      <a href="#muhammad" class="btn-explore reveal reveal-delay-4">
+        <span>Explore the Figures</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       FIGURE SECTIONS — One section per historical figure
+       ============================================================ -->
+
+  <!-- ===== 1. PROPHET MUHAMMAD ===== -->
+  <section class="figure-section" id="muhammad" data-category="Religious Leader">
+    <div class="section-bg-accent accent-religion" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">01</span>
+        <span class="category-tag tag-religion">⚡ Religious Leader</span>
+      </div>
+
+      <div class="figure-layout">
+        <!-- Image Block -->
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Prophet Muhammed PBUH.avif" alt="Prophet Muhammad" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: c. 570 CE — Died: 632 CE</span>
+            <span class="meta-origin">📍 Mecca, Arabia</span>
+          </div>
+        </div>
+
+        <!-- Content Block -->
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Prophet Muhammad</h2>
+          <p class="figure-tagline reveal">The Messenger of God & Founder of Islam</p>
+
+          <p class="figure-bio reveal">
+            Prophet Muhammad ﷺ was born in Mecca around 570 CE and became the founder of Islam,
+            one of the world's largest religions with over 1.8 billion followers today. Orphaned
+            at a young age, he grew up known for his honesty and integrity, earning the title
+            <em>Al-Amin</em> — "the trustworthy." At the age of 40, he received the first
+            revelation of the Quran. Over the following 23 years, he transformed a fragmented
+            tribal society into a unified civilization rooted in justice, compassion, and
+            spiritual devotion. His teachings established principles of brotherhood, equality,
+            and human dignity that remain profoundly relevant across the modern world.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Final Prophet of Islam and delivered the Quran to humanity</li>
+                <li>Established principles of social justice and equality</li>
+                <li>United Arabian tribes under a single moral framework</li>
+                <li>Championed rights of women, the poor, and the enslaved</li>
+                <li>Created the Constitution of Medina — an early model of pluralism</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Transformed Arabia within a single generation</li>
+                <li>Established a civilization spanning from Spain to India</li>
+                <li>Named #1 in Michael Hart's "The 100" most influential people</li>
+                <li>His model of leadership studied in business schools globally</li>
+                <li>Over 1.8 billion follow his teachings today</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"The best among you are those who have the best character."</p>
+            <cite>— Prophet Muhammad ﷺ</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 2. ISAAC NEWTON ===== -->
+  <section class="figure-section figure-section-alt" id="newton" data-category="Scientist">
+    <div class="section-bg-accent accent-science" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">02</span>
+        <span class="category-tag tag-science">🔬 Scientist</span>
+      </div>
+
+      <div class="figure-layout figure-layout-reverse">
+        <!-- Image Block -->
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Newton1.avif" alt="Isaac Newton" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 1643 — Died: 1727</span>
+            <span class="meta-origin">📍 Lincolnshire, England</span>
+          </div>
+        </div>
+
+        <!-- Content Block -->
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Isaac Newton</h2>
+          <p class="figure-tagline reveal">Father of Classical Mechanics & Calculus</p>
+
+          <p class="figure-bio reveal">
+            Sir Isaac Newton stands as arguably the greatest scientist in human history.
+            Born prematurely on Christmas Day 1643, he overcame a difficult childhood to
+            attend Cambridge University. During the Great Plague of 1665–66, while Cambridge
+            closed, Newton retreated to his farm and in just 18 months conceived the laws of
+            gravity, invented calculus, and began his revolutionary work on optics — arguably
+            the most productive intellectual period of any individual in recorded history.
+            His masterwork, <em>Principia Mathematica</em>, published in 1687, unified the
+            motion of celestial bodies and terrestrial objects under a single mathematical
+            framework, fundamentally changing humanity's understanding of the universe.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Formulated the three Laws of Motion</li>
+                <li>Discovered the Law of Universal Gravitation</li>
+                <li>Co-invented calculus (independently of Leibniz)</li>
+                <li>Decomposed white light into the visible spectrum</li>
+                <li>Invented the reflecting telescope</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Published <em>Principia Mathematica</em> (1687)</li>
+                <li>Published <em>Opticks</em> (1704)</li>
+                <li>Elected President of the Royal Society (1703–1727)</li>
+                <li>Knighted by Queen Anne in 1705</li>
+                <li>Named greatest scientist of all time by many polls</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"If I have seen further, it is by standing on the shoulders of giants."</p>
+            <cite>— Isaac Newton</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 3. ELON MUSK ===== -->
+  <section class="figure-section" id="musk" data-category="Modern Innovation">
+    <div class="section-bg-accent accent-innovation" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">03</span>
+        <span class="category-tag tag-innovation">🚀 Modern Innovation</span>
+      </div>
+
+      <div class="figure-layout">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Elon.jpg" alt="Elon Musk" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: June 28, 1971 — Present</span>
+            <span class="meta-origin">📍 Pretoria, South Africa</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Elon Musk</h2>
+          <p class="figure-tagline reveal">CEO of Tesla & SpaceX — Architect of the Future</p>
+
+          <p class="figure-bio reveal">
+            Elon Musk is the most audacious entrepreneur of the 21st century — a man who
+            simultaneously pursues goals that most would consider individually impossible.
+            Born in Pretoria, South Africa, he moved to the US, co-founded PayPal, and then
+            poured his entire fortune into two ventures the world said would fail: an electric
+            car company and a private rocket company. Both survived. Tesla accelerated the
+            global transition to sustainable energy, while SpaceX became the first private
+            company to send humans to orbit and return rockets for reuse. With ventures
+            spanning tunneling, neural interfaces, and artificial intelligence, Musk operates
+            at a scale of ambition that reshapes entire industries.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Pioneered mass-market electric vehicles via Tesla</li>
+                <li>Revolutionized aerospace with reusable rockets (SpaceX)</li>
+                <li>Founded Neuralink — brain-computer interface research</li>
+                <li>Accelerated global adoption of solar energy via SolarCity</li>
+                <li>Building Starlink — global satellite internet coverage</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>First private company to dock with the ISS (SpaceX, 2012)</li>
+                <li>Tesla became the world's most valuable automaker</li>
+                <li>Falcon 9 — world's most frequently launched rocket</li>
+                <li>Became world's wealthiest person multiple times</li>
+                <li>TIME Person of the Year, 2021</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"When something is important enough, you do it even if the odds are not in your favor."</p>
+            <cite>— Elon Musk</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 4. NELSON MANDELA ===== -->
+  <section class="figure-section figure-section-alt" id="mandela" data-category="Peace">
+    <div class="section-bg-accent accent-peace" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">04</span>
+        <span class="category-tag tag-peace">🕊 Peace</span>
+      </div>
+
+      <div class="figure-layout figure-layout-reverse">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Nelson Mendala.png" alt="Nelson Mandela" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 1918 — Died: 2013</span>
+            <span class="meta-origin">📍 Mvezo, South Africa</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Nelson Mandela</h2>
+          <p class="figure-tagline reveal">Anti-Apartheid Icon & Father of the Rainbow Nation</p>
+
+          <p class="figure-bio reveal">
+            Nelson Rolihlahla Mandela spent 27 years imprisoned on Robben Island for daring
+            to fight racial apartheid in South Africa — and emerged without bitterness,
+            choosing reconciliation over revenge. His moral stature is almost without
+            parallel in modern history. Trained as a lawyer, Mandela co-founded the ANC
+            Youth League and led campaigns of non-violent resistance before the apartheid
+            government forced him underground. Captured in 1964, he could have walked free
+            in exchange for renouncing armed struggle — he refused. When he finally left
+            prison in 1990, he led South Africa's peaceful transition to democracy and
+            became the nation's first Black president in 1994. He remains the world's
+            most beloved symbol of dignity, forgiveness, and perseverance.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Dismantled South Africa's apartheid system peacefully</li>
+                <li>Led multi-racial democratic elections in 1994</li>
+                <li>Established the Truth & Reconciliation Commission</li>
+                <li>Championed HIV/AIDS awareness in Africa</li>
+                <li>Founded the Nelson Mandela Foundation for social justice</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Nobel Peace Prize, 1993 (shared with de Klerk)</li>
+                <li>South Africa's first democratically elected Black president</li>
+                <li>Over 250 international awards and honorary degrees</li>
+                <li>Mandela Day (July 18) declared by the United Nations</li>
+                <li>Named one of the 100 most influential people of the century</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"It always seems impossible until it is done."</p>
+            <cite>— Nelson Mandela</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 5. MARTIN LUTHER KING JR. ===== -->
+  <section class="figure-section" id="mlk" data-category="Civil Rights">
+    <div class="section-bg-accent accent-rights" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">05</span>
+        <span class="category-tag tag-rights">✊ Civil Rights</span>
+      </div>
+
+      <div class="figure-layout">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Martin Luther King Jr..webp" alt="Martin Luther King Jr." class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 1929 — Died: 1968</span>
+            <span class="meta-origin">📍 Atlanta, Georgia, USA</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Martin Luther King Jr.</h2>
+          <p class="figure-tagline reveal">Voice of the Civil Rights Movement</p>
+
+          <p class="figure-bio reveal">
+            Dr. Martin Luther King Jr. was an American Baptist minister and activist who
+            became the most visible spokesperson and leader of the Civil Rights Movement
+            from 1955 until his assassination in 1968. Inspired by Gandhi's philosophy of
+            nonviolent resistance, King organized marches, boycotts, and sit-ins that
+            dismantled legal segregation in America. His "I Have a Dream" speech, delivered
+            to 250,000 people in Washington D.C. in 1963, stands as one of the greatest
+            pieces of oratory in human history. King demonstrated that moral courage and
+            peaceful resistance are more powerful than hatred — a lesson that continues to
+            inspire freedom movements worldwide. He was awarded the Nobel Peace Prize at
+            35, the youngest recipient at that time.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Led the Montgomery Bus Boycott (1955–56)</li>
+                <li>Organized the March on Washington (1963)</li>
+                <li>Championed the Civil Rights Act of 1964</li>
+                <li>Advocated for the Voting Rights Act of 1965</li>
+                <li>Expanded the movement to economic justice and anti-war activism</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Nobel Peace Prize, 1964 (youngest recipient at the time)</li>
+                <li>TIME Magazine Man of the Year, 1963</li>
+                <li>Presidential Medal of Freedom (posthumous, 1977)</li>
+                <li>Congressional Gold Medal (posthumous, 2004)</li>
+                <li>MLK Day — US federal holiday since 1983</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that."</p>
+            <cite>— Martin Luther King Jr.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 6. CHE GUEVARA ===== -->
+  <section class="figure-section figure-section-alt" id="guevara" data-category="Revolution">
+    <div class="section-bg-accent accent-revolution" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">06</span>
+        <span class="category-tag tag-revolution">⚔ Revolution</span>
+      </div>
+
+      <div class="figure-layout figure-layout-reverse">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Che Guevara.avif" alt="Che Guevara" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 1928 — Died: 1967</span>
+            <span class="meta-origin">📍 Rosario, Argentina</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Che Guevara</h2>
+          <p class="figure-tagline reveal">Marxist Revolutionary & Symbol of Resistance</p>
+
+          <p class="figure-bio reveal">
+            Ernesto "Che" Guevara was an Argentine Marxist revolutionary, physician, author,
+            guerrilla leader, and diplomat. His formative "Motorcycle Diaries" journey across
+            South America exposed him to extreme poverty and inequality, radicalizing him
+            permanently. He became a key figure in the Cuban Revolution alongside Fidel Castro,
+            helping overthrow the Batista regime in 1959. Guevara then served as a minister
+            in Cuba's revolutionary government before departing to spread revolution in the
+            Congo and Bolivia. He was captured and executed in Bolivia in 1967 at just 39.
+            His iconic photograph by Alberto Korda became the most reproduced image in
+            photography history — Guevara remains a global symbol of rebellion, sacrifice,
+            and the fight against imperialism.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Played a decisive role in the Cuban Revolution (1956–59)</li>
+                <li>Served as President of Cuba's National Bank</li>
+                <li>Led Cuba's Ministry of Industry</li>
+                <li>Trained revolutionary movements across Latin America & Africa</li>
+                <li>Authored influential texts on guerrilla warfare strategy</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Architect of Cuban land reform and literacy campaigns</li>
+                <li>Led Cuba's delegation to the UN General Assembly</li>
+                <li>TIME Magazine's 100 Most Important People of the 20th Century</li>
+                <li>His face became the world's most recognized political image</li>
+                <li>Inspired generations of anti-colonial movements globally</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"Be realistic, demand the impossible."</p>
+            <cite>— Che Guevara</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 7. NAPOLEON BONAPARTE ===== -->
+  <section class="figure-section" id="napoleon" data-category="Military Leadership">
+    <div class="section-bg-accent accent-military" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">07</span>
+        <span class="category-tag tag-military">⚜ Military Leadership</span>
+      </div>
+
+      <div class="figure-layout">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Napoleon-Bonaparte.jpg" alt="Napoleon Bonaparte" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 1769 — Died: 1821</span>
+            <span class="meta-origin">📍 Corsica, France</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Napoleon Bonaparte</h2>
+          <p class="figure-tagline reveal">Emperor of France & Master Military Strategist</p>
+
+          <p class="figure-bio reveal">
+            Napoleon Bonaparte rose from obscure Corsican origins to become Emperor of
+            the French and one of history's greatest military commanders. In a career
+            spanning just two decades, he reshaped the map of Europe and left a legal,
+            administrative, and cultural legacy that endures to this day. Rising rapidly
+            through the ranks during the French Revolution, he seized power in a coup
+            in 1799 and crowned himself Emperor in 1804. At his peak, he controlled
+            most of continental Europe. His military genius — characterized by speed,
+            flexibility, and psychological mastery — is still studied at military
+            academies worldwide. His defeat at Waterloo in 1815 and subsequent exile
+            to St. Helena could not erase a legacy that permanently modernized warfare,
+            law, and governance.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Codified the Napoleonic Code — basis of law in 50+ nations</li>
+                <li>Modernized France's administrative and education systems</li>
+                <li>Founded the Bank of France and modern taxation system</li>
+                <li>Pioneered the Corps system of military organization</li>
+                <li>Spread revolutionary ideals of liberty across Europe</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Won over 60 of ~70 battles fought</li>
+                <li>Controlled an empire of over 70 million people</li>
+                <li>Crowned Emperor of France, 1804</li>
+                <li>His strategies redefined modern warfare</li>
+                <li>His legal code still forms the foundation of French law</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"Impossible is a word found only in the dictionary of fools."</p>
+            <cite>— Napoleon Bonaparte</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 8. JULIUS CAESAR ===== -->
+  <section class="figure-section figure-section-alt" id="caesar" data-category="Political Leadership">
+    <div class="section-bg-accent accent-political" aria-hidden="true"></div>
+    <div class="figure-container">
+
+      <div class="figure-header reveal">
+        <span class="figure-number">08</span>
+        <span class="category-tag tag-political">🏛 Political Leadership</span>
+      </div>
+
+      <div class="figure-layout figure-layout-reverse">
+        <div class="figure-image-block reveal">
+          <div class="figure-img-wrapper">
+            <img src="Julius Caesar.webp" alt="Julius Caesar" class="figure-img"
+              onerror="this.parentElement.classList.add('img-error'); this.style.display='none';" />
+            
+          </div>
+          <div class="figure-meta">
+            <span class="meta-dates">Born: 100 BC — Died: 44 BC</span>
+            <span class="meta-origin">📍 Rome, Roman Republic</span>
+          </div>
+        </div>
+
+        <div class="figure-content">
+          <h2 class="figure-name reveal">Julius Caesar</h2>
+          <p class="figure-tagline reveal">Roman General, Statesman & Political Architect</p>
+
+          <p class="figure-bio reveal">
+            Gaius Julius Caesar stands as one of antiquity's most extraordinary figures —
+            simultaneously a brilliant general, a masterful orator, a prolific writer, and a
+            visionary politician who transformed the Roman Republic into an empire that would
+            shape Western civilization for two millennia. Born into a patrician family of
+            modest means, Caesar leveraged political alliances, military brilliance in Gaul,
+            and an audacious crossing of the Rubicon River to seize control of Rome.
+            His social reforms — land redistribution, debt relief, calendar reform — addressed
+            deep inequalities of Roman society. His assassination on the Ides of March in
+            44 BC by conspirators who feared his growing power only accelerated Rome's
+            transition to the Empire that his adopted heir Augustus would complete.
+          </p>
+
+          <div class="figure-details reveal">
+            <div class="detail-col">
+              <h4 class="detail-heading">Key Contributions</h4>
+              <ul class="detail-list">
+                <li>Conquered Gaul, expanding Rome's territory massively</li>
+                <li>Reformed the Roman calendar (basis of the Julian Calendar)</li>
+                <li>Implemented land redistribution for the poor</li>
+                <li>Extended Roman citizenship to provincial subjects</li>
+                <li>Authored <em>Commentarii de Bello Gallico</em> — a military classic</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4 class="detail-heading">Achievements</h4>
+              <ul class="detail-list">
+                <li>Declared dictator perpetuo (Dictator in Perpetuity)</li>
+                <li>Won the Roman Civil War and unified the Republic</li>
+                <li>Conquered Britain and Germania</li>
+                <li>His name became the title "Kaiser" and "Czar"</li>
+                <li>Laid groundwork for the Roman Empire's 500-year reign</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="figure-quote reveal">
+            <p>"Experience is the teacher of all things."</p>
+            <cite>— Julius Caesar</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER — Links, social, final message
+       ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="footer-container">
+
+      <!-- Top Row -->
+      <div class="footer-top">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="footer-logo">NF</span>
+          <h3 class="footer-name">Noor Faisel</h3>
+          <p class="footer-bio-short">
+           Short Professional Bio <br>
+
+Noor Faisel is a refugee development technologist and student in Bangladesh, originally from Myanmar. He is the founder of GRDM, a humanitarian initiative focused on empowering refugees through innovation, education, and sustainable development. A website developer and aspiring AI educator, he has a strong interest in Middle Eastern analysis, global policy, and technology. Combining lived experience with research-driven insight, he advocates for inclusive solutions for displaced communities worldwide.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">↑ Home</a></li>
+            <li><a href="#muhammad">Prophet Muhammad</a></li>
+            <li><a href="#newton">Isaac Newton</a></li>
+            <li><a href="#musk">Elon Musk</a></li>
+            <li><a href="#mandela">Nelson Mandela</a></li>
+            <li><a href="#mlk">Martin Luther King Jr.</a></li>
+            <li><a href="#guevara">Che Guevara</a></li>
+            <li><a href="#napoleon">Napoleon Bonaparte</a></li>
+            <li><a href="#caesar">Julius Caesar</a></li>
+          </ul>
+        </div>
+
+        <!-- Personal Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Find Me Online</h4>
+          <ul class="footer-social">
+            <li>
+              <a href="https://github.com/faisel-234" class="social-link">
+                <span class="social-icon">🌐</span>
+                <span>Github</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://about.me/noorfaisel" class="social-link">
+                <span class="social-icon">👤</span>
+                <span>Bio / About</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://noorfaisel.medium.com/" class="social-link">
+                <span class="social-icon">✍</span>
+                <span>Medium</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/noor-faisel-60638a334?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link">
+                <span class="social-icon">💼</span>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/short59587" class="social-link">
+                <span class="social-icon">𝕏</span>
+                <span>X (Twitter)</span>
+              </a>
+            </li>
+            <li>
+              <a href="I'm on Instagram as @noorfaisel29. Install the app to follow my photos and videos. https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=zr9cwhe" class="social-link">
+                <span class="social-icon">📸</span>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a href="nm0358274@gmail.com" class="social-link">
+                <span class="social-icon">📧</span>
+                <span>Gmail</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/1RKT2jRu8R/" class="social-link">
+                <span class="social-icon">📘</span>
+                <span>Facebook</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <!-- Final Message -->
+      <div class="footer-bottom">
+        <p class="footer-final-message">
+          "These figures inspire me to grow, learn, and shape my future."
+        </p>
+        <p class="footer-credit">
+          Crafted with care by <strong>Noor Faisel</strong> &nbsp;·&nbsp; 2025
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
